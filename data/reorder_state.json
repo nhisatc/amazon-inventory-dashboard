@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "reorder": {
     "B08Y7X8375": {
       "name": "Hydrogen Peroxide 3% 32oz",
-      "order_qty": 1695
+      "order_qty": 1696
     },
     "B097HP7DQ6": {
       "name": "Castor Oil 1 Gal",
-      "order_qty": 264
+      "order_qty": 309
     },
     "B097LTHS4S": {
       "name": "Vegetable Glycerin 32oz",
-      "order_qty": 7980
+      "order_qty": 8251
     },
     "B0981HX5NG": {
       "name": "Mineral Oil 8oz",
@@ -19,7 +19,7 @@
     },
     "B0BR99MF15": {
       "name": "Vegetable Glycerin 1 Gal",
-      "order_qty": 7409
+      "order_qty": 7559
     }
   },
   "monitor": {
